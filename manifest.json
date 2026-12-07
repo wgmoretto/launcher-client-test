@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "Data/settings-example.ini",
+      "size": 41,
+      "sha256": "0FBD6E09C661924B9D802D9CB6E6D210FF742A37FD7A54C81CCE4E92B825A7E3",
+      "url": "https://raw.githubusercontent.com/wgmoretto/launcher-client-test/367db8c771978e4285d5698784235c453eb513d7/client/Data/settings-example.ini"
+    },
+    {
+      "path": "Data/texto com espa\u00E7o.txt",
+      "size": 47,
+      "sha256": "60EA2A0F370EDD7E64EB4FE6C8C12D1CC32B87FDE8F48F44492B2AC2C1723DEA",
+      "url": "https://raw.githubusercontent.com/wgmoretto/launcher-client-test/367db8c771978e4285d5698784235c453eb513d7/client/Data/texto%20com%20espa%C3%A7o.txt"
+    },
+    {
+      "path": "Data/version.txt",
+      "size": 33,
+      "sha256": "4E1E07752175BC21A88376DCB61E74D7750552E2F38808A6A2A6C1D3144596C7",
+      "url": "https://raw.githubusercontent.com/wgmoretto/launcher-client-test/367db8c771978e4285d5698784235c453eb513d7/client/Data/version.txt"
+    },
+    {
+      "path": "empty.dat",
+      "size": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "url": "https://raw.githubusercontent.com/wgmoretto/launcher-client-test/367db8c771978e4285d5698784235c453eb513d7/client/empty.dat"
+    },
+    {
+      "path": "Main.exe",
+      "size": 5120,
+      "sha256": "A06620F1BADFA8C08895C98AAB036CB0FEA386DB79C1EC2D537F47D8C404BB8B",
+      "url": "https://raw.githubusercontent.com/wgmoretto/launcher-client-test/367db8c771978e4285d5698784235c453eb513d7/client/Main.exe"
+    }
+  ]
+}
